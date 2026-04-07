@@ -287,4 +287,4 @@ For questions or support, please open an issue in the repository.
 
 ---
 
-Made with ❤️ by FreshCart Team
+Made with ❤️ by <a href="https://faizan-ali-portfolio.vercel.app/">Faizan Ali
