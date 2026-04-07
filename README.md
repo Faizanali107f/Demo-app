@@ -46,7 +46,7 @@ A modern, responsive grocery shopping web application built with Node.js, Expres
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd "Demo app"
+   cd freshcart
    ```
 
 2. **Install dependencies**
